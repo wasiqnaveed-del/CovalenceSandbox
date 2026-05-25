@@ -1,0 +1,6 @@
+{
+  "name": "Eafa Assets Operations",
+  "description": "Unified dashboard to track assets, maintenance logs, breakdown logs, expenses, and schedules in real-time with Google Sheets, barcode search, security, and PDF reporting.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
